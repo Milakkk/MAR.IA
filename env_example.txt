@@ -1,0 +1,11 @@
+# OpenAI API
+OPENAI_API_KEY=sua_chave_api_openai_aqui
+OPENAI_ASSISTANT_ID=seu_assistant_id_aqui
+
+# Slack Bot
+SLACK_BOT_TOKEN=xoxb-seu_bot_token_aqui
+SLACK_SIGNING_SECRET=seu_signing_secret_aqui
+SLACK_APP_TOKEN=xapp-seu_app_token_aqui
+
+# Configurações do Bot
+BOT_NAME=SeuAssistenteAI
